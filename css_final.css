@@ -357,8 +357,7 @@ text-shadow: -0.75px -0.75px 0 black,0.75px -0.75px 0 black,-0.75px 0.75px 0 bla
 
 .wy {
     background:linear-gradient(90deg,white 50%,yellow 50%);
-    color: white;text-align: center;
-　　text-shadow: -0.75px -0.75px 0 black,0.75px -0.75px 0 black,-0.75px 0.75px 0 black,0.75px 0.75px 0 black;
+    color: black;text-align: center;
 }
 
 .wg {
@@ -549,6 +548,12 @@ text-shadow: -0.75px -0.75px 0 black,0.75px -0.75px 0 black,-0.75px 0.75px 0 bla
     text-shadow: -0.75px -0.75px 0 black,0.75px -0.75px 0 black,-0.75px 0.75px 0 black,0.75px 0.75px 0 black;
 }
 
+.yrk {
+    background:linear-gradient(90deg,yellow 33%,red 34%,66%,black 33%);
+    color: white;text-align: center;
+    text-shadow: -0.75px -0.75px 0 black,0.75px -0.75px 0 black,-0.75px 0.75px 0 black,0.75px 0.75px 0 black;
+}
+
 .wbg {
     background:linear-gradient(90deg,white 33%,blue 34%,66%,green 33%);
     color: white;text-align: center;
@@ -564,4 +569,15 @@ text-shadow: -0.75px -0.75px 0 black,0.75px -0.75px 0 black,-0.75px 0.75px 0 bla
     background:linear-gradient(90deg,black 33%,yellow 34%,66%,purple 33%);
     color: white;text-align: center;
     text-shadow: -0.75px -0.75px 0 black,0.75px -0.75px 0 black,-0.75px 0.75px 0 black,0.75px 0.75px 0 black;
+}
+
+.pyk {
+    background:linear-gradient(90deg,purple 33%,yellow 34%,66%,black 33%);
+    color: white;text-align: center;
+    text-shadow: -0.75px -0.75px 0 black,0.75px -0.75px 0 black,-0.75px 0.75px 0 black,0.75px 0.75px 0 black;
+}
+
+.gkr {
+    background:linear-gradient(90deg,green 33%,black 34%,66%,red 33%);
+    color: white;text-align: center;
 }
