@@ -166,7 +166,7 @@ align-items: center;
 overflow: hidden;
 }
 .cut1 img {
-	width: 670px;
+width: 670px;
 }
 .cut2{
 display: inline-block;
@@ -184,7 +184,6 @@ overflow: hidden;
 .r {
     background:linear-gradient(red);
     color: white;text-align: center;
-text-align: center;
 }
 
 .b {
@@ -316,8 +315,8 @@ text-align: center;
 
 .yb {
     background:linear-gradient(90deg,yellow 50%,blue 50%);
-    color: black;text-align: center;
-    text-shadow: -0.75px -0.75px 0 white,0.75px -0.75px 0 white,-0.75px 0.75px 0 white,0.75px 0.75px 0 white;
+    color: white;text-align: center;
+    text-shadow: -0.75px -0.75px 0 black,0.75px -0.75px 0 black,-0.75px 0.75px 0 black,0.75px 0.75px 0 black;
 }
 
 .yg {
@@ -459,6 +458,12 @@ text-shadow: -0.75px -0.75px 0 black,0.75px -0.75px 0 black,-0.75px 0.75px 0 bla
     text-shadow: -0.75px -0.75px 0 black,0.75px -0.75px 0 black,-0.75px 0.75px 0 black,0.75px 0.75px 0 black;
 }
 
+.byr {
+    background:linear-gradient(90deg,blue 33%,yellow 34%,66%,red 33%);
+    color: white;text-align: center;
+    text-shadow: -0.75px -0.75px 0 black,0.75px -0.75px 0 black,-0.75px 0.75px 0 black,0.75px 0.75px 0 black;
+}
+
 .grb {
     background:linear-gradient(90deg,green 33%,red 34%,66%,blue 33%);
     color: white;text-align: center;
@@ -512,16 +517,17 @@ text-shadow: -0.75px -0.75px 0 black,0.75px -0.75px 0 black,-0.75px 0.75px 0 bla
     text-shadow: -0.75px -0.75px 0 black,0.75px -0.75px 0 black,-0.75px 0.75px 0 black,0.75px 0.75px 0 black;
 }
 
-.kyr {
-    background:linear-gradient(90deg,black 33%,yellow 34%,66%,red 33%);
-    color: white;text-align: center;
-    text-shadow: -0.75px -0.75px 0 black,0.75px -0.75px 0 black,-0.75px 0.75px 0 black,0.75px 0.75px 0 black;
-}
+
 
 .gyk {
     background:linear-gradient(90deg,green 33%,yellow 34%,66%,black 33%);
     color: white;text-align: center;
     text-shadow: -0.75px -0.75px 0 black,0.75px -0.75px 0 black,-0.75px 0.75px 0 black,0.75px 0.75px 0 black;
+}
+
+.gkr {
+    background:linear-gradient(90deg,green 33%,black 34%,66%,red 33%);
+    color: white;text-align: center;
 }
 
 .bky {
@@ -530,11 +536,6 @@ text-shadow: -0.75px -0.75px 0 black,0.75px -0.75px 0 black,-0.75px 0.75px 0 bla
     text-shadow: -0.75px -0.75px 0 black,0.75px -0.75px 0 black,-0.75px 0.75px 0 black,0.75px 0.75px 0 black;
 }
 
-.pky {
-    background:linear-gradient(90deg,purple 33%,black 34%,66%,yellow 33%);
-    color: white;text-align: center;
-    text-shadow: -0.75px -0.75px 0 black,0.75px -0.75px 0 black,-0.75px 0.75px 0 black,0.75px 0.75px 0 black;
-}
 
 .gyb {
     background:linear-gradient(90deg,green 33%,yellow 34%,66%,blue 33%);
@@ -554,8 +555,8 @@ text-shadow: -0.75px -0.75px 0 black,0.75px -0.75px 0 black,-0.75px 0.75px 0 bla
     text-shadow: -0.75px -0.75px 0 black,0.75px -0.75px 0 black,-0.75px 0.75px 0 black,0.75px 0.75px 0 black;
 }
 
-.wbg {
-    background:linear-gradient(90deg,white 33%,blue 34%,66%,green 33%);
+.ywr {
+    background:linear-gradient(90deg,yellow 33%,white 34%,66%,red 33%);
     color: white;text-align: center;
     text-shadow: -0.75px -0.75px 0 black,0.75px -0.75px 0 black,-0.75px 0.75px 0 black,0.75px 0.75px 0 black;
 }
@@ -565,19 +566,47 @@ text-shadow: -0.75px -0.75px 0 black,0.75px -0.75px 0 black,-0.75px 0.75px 0 bla
     color: white;text-align: center;
 }
 
-.kyp {
-    background:linear-gradient(90deg,black 33%,yellow 34%,66%,purple 33%);
-    color: white;text-align: center;
-    text-shadow: -0.75px -0.75px 0 black,0.75px -0.75px 0 black,-0.75px 0.75px 0 black,0.75px 0.75px 0 black;
-}
-
 .pyk {
     background:linear-gradient(90deg,purple 33%,yellow 34%,66%,black 33%);
     color: white;text-align: center;
     text-shadow: -0.75px -0.75px 0 black,0.75px -0.75px 0 black,-0.75px 0.75px 0 black,0.75px 0.75px 0 black;
 }
 
-.gkr {
-    background:linear-gradient(90deg,green 33%,black 34%,66%,red 33%);
+.pky {
+    background:linear-gradient(90deg,purple 33%,black 34%,66%,yellow 33%);
     color: white;text-align: center;
+    text-shadow: -0.75px -0.75px 0 black,0.75px -0.75px 0 black,-0.75px 0.75px 0 black,0.75px 0.75px 0 black;
 }
+
+.kyp {
+    background:linear-gradient(90deg,black 33%,yellow 34%,66%,purple 33%);
+    color: white;text-align: center;
+    text-shadow: -0.75px -0.75px 0 black,0.75px -0.75px 0 black,-0.75px 0.75px 0 black,0.75px 0.75px 0 black;
+}
+
+.kyr {
+    background:linear-gradient(90deg,black 33%,yellow 34%,66%,red 33%);
+    color: white;text-align: center;
+    text-shadow: -0.75px -0.75px 0 black,0.75px -0.75px 0 black,-0.75px 0.75px 0 black,0.75px 0.75px 0 black;
+}
+
+.kpr {
+    background:linear-gradient(90deg,black 33%,purple 34%,66%,red 33%);
+    color: white;text-align: center;
+    text-shadow: -0.75px -0.75px 0 black,0.75px -0.75px 0 black,-0.75px 0.75px 0 black,0.75px 0.75px 0 black;
+}
+
+.wbg {
+    background:linear-gradient(90deg,white 33%,blue 34%,66%,green 33%);
+    color: white;text-align: center;
+    text-shadow: -0.75px -0.75px 0 black,0.75px -0.75px 0 black,-0.75px 0.75px 0 black,0.75px 0.75px 0 black;
+}
+
+.wrp {
+    background:linear-gradient(90deg,white 33%,red 34%,66%,purple 33%);
+    color: white;text-align: center;
+    text-shadow: -0.75px -0.75px 0 black,0.75px -0.75px 0 black,-0.75px 0.75px 0 black,0.75px 0.75px 0 black;
+}
+
+
+
